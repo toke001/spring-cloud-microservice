@@ -1,0 +1,13 @@
+# Gradle runtime variables
+.gradle/
+build/
+
+# Kotlin / Java / IDEA
+.idea/
+*.iml
+*.iws
+.DS_Store
+
+# Docker volumes and envs
+.env
+
